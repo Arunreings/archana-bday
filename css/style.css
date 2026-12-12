@@ -1,0 +1,183 @@
+/* === BASE === */
+:root{--sky:#00bde0;--light:#e0f8fc;--soft:#b3ebf5;--bg:#F5FBFF;--ink:#29465B;--blue:#00bde0}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 'Nunito Sans',sans-serif;color:var(--ink);background:linear-gradient(var(--light),var(--bg),var(--light));overflow-x:hidden;padding-bottom:80px}
+body.locked{overflow:hidden}
+h1,h2{font-family:'Young Serif',serif;font-weight:400;line-height:1.2}
+section{max-width:680px;margin:auto;padding:64px 20px;text-align:center;position:relative}
+button,select{font:inherit;color:var(--ink);border:0;border-radius:30px;padding:10px 20px;margin:6px;background:var(--sky);cursor:pointer}
+select{background:#fff}
+.card{background:#ffffffb0;backdrop-filter:blur(8px);border-radius:20px;padding:24px;box-shadow:0 8px 24px #4aa3d830}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+img,video,canvas{max-width:100%}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:16px;overflow-x:auto;padding:12px 20px;background:#ffffffd0}
+nav a{color:var(--ink);white-space:nowrap;text-decoration:none}
+/* === 1 WELCOME + KITE === */
+#welcome{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(var(--sky),var(--bg));transition:opacity .8s,visibility .8s}
+#welcome.gone{opacity:0;visibility:hidden}
+.cloud{position:absolute;top:15%;width:180px;height:56px;border-radius:50px;background:#fff;box-shadow:40px -22px 0 -4px #fff;animation:drift 30s linear infinite}
+.c2{top:75%;animation-delay:-15s}
+@keyframes drift{from{left:-240px}to{left:110%}}
+#kite{position:fixed;right:6px;top:60px;width:18px;height:18px;background:var(--blue);transform:rotate(45deg);z-index:4}
+main{background:linear-gradient(var(--blue),var(--blue)) right 14px top/1px 100% no-repeat}
+/* === 2-3 ABOUT + TIMELINE === */
+.pic{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--soft)}
+#timeline details{background:#fff;padding:12px 12px 16px;margin:24px auto;max-width:360px;border-radius:8px;box-shadow:0 8px 20px #4aa3d830;cursor:pointer}
+summary{font-family:Caveat,cursive;font-size:1.5rem}
+/* === 4 BOOTH === */
+#video{width:100%;max-width:360px;aspect-ratio:1;object-fit:cover;transform:scaleX(-1);border-radius:20px}
+#photo{width:100%;max-width:360px;display:block;margin:auto}
+/* === 5 CAKE === */
+.cake{width:220px;height:110px;margin:80px auto 20px;border-radius:16px;background:linear-gradient(#fff 30%,var(--sky) 30%);position:relative;box-shadow:0 10px 20px #4aa3d840}
+#candles{position:absolute;bottom:100%;width:100%;display:flex;justify-content:space-evenly}
+#candles i{width:8px;height:44px;background:var(--blue);position:relative;border-radius:3px}
+#candles.lit i::after{content:'';position:absolute;top:-20px;left:-3px;width:14px;height:20px;border-radius:50% 50% 40% 40%;background:#ffc94d;animation:flick .4s infinite alternate}
+@keyframes flick{to{transform:scale(.8,1.1)}}
+/* === 6 SCRATCH === */
+.scratch{position:relative;height:160px;background:#fff;border-radius:16px;overflow:hidden}
+.scratch p{padding:40px 16px}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+/* === 7 MUSIC === */
+#player{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;align-items:center;justify-content:center;gap:4px;background:#fffffff0;padding:6px}
+#cover{width:40px;height:40px;object-fit:cover;border-radius:8px}
+#song{max-width:35vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#bars i{display:inline-block;width:3px;height:6px;margin:1px;background:var(--blue)}
+.playing #bars i{animation:beat .5s infinite alternate}.playing #bars i:nth-child(2){animation-delay:.2s}
+@keyframes beat{to{height:20px}}
+/* === 8 LETTER === */
+#envelope{width:240px;height:150px;border-radius:10px;background:linear-gradient(160deg,transparent 49%,var(--soft) 50%),linear-gradient(200deg,transparent 49%,var(--soft) 50%),var(--sky)}
+#paper{font:1.5rem/1.5 Caveat,cursive;white-space:pre-wrap;text-align:left}
+/* === 9 QUIZ === */
+#quizBox button{display:block;width:100%;margin:8px 0}
+/* === 10 FORTUNE === */
+#cookie{width:150px;height:90px;border-radius:90px 90px 30px 30px;background:#f3cd85}
+#cookie.open{animation:shake .5s}
+@keyframes shake{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+/* === 11 GARDEN === */
+#bed{position:relative;height:320px;border-radius:20px;background:linear-gradient(#fff 45%,#cfe9d9);cursor:crosshair}
+.flower{position:absolute;transform:translate(-50%,-50%);font-size:40px;background:none;padding:0;margin:0}
+/* === 12 FINALE + CONFETTI === */
+#finale{min-height:80vh}
+.bit{position:fixed;top:-20px;width:8px;height:14px;z-index:15;pointer-events:none;animation:fall 3s ease-in forwards}
+.balloon{position:fixed;bottom:-90px;width:50px;height:64px;border-radius:50%;z-index:14;pointer-events:none;animation:rise 6s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@keyframes rise{to{transform:translateY(-125vh)}}
+/* === ACCESSIBILITY === */
+@media(prefers-reduced-motion:reduce){.cloud,.bit,.balloon{display:none}html{scroll-behavior:auto}}
+
+/* === CUTE THEME (delete this block to go back to the plain look) === */
+body{background:radial-gradient(circle at 10% 20%,#b3ebf5 0 90px,transparent 220px),radial-gradient(circle at 90% 60%,#b3ebf5 0 80px,transparent 240px),#f5fdff}
+h1,h2{font-size:2.2rem;text-shadow:3px 3px 0 #b3ebf5}
+h2::after{content:' ♥';color:#00bde0;display:inline-block;animation:beatHeart 1.2s infinite}
+button{color:#0f3042;font-weight:700;background:#00bde0;box-shadow:0 5px 0 #0090ad;transition:transform .2s}
+button:hover{transform:translateY(-3px) rotate(-2deg)}button:active{transform:translateY(3px);box-shadow:none}
+#enter{animation:pulse 1.6s infinite}
+.card{border:3px dashed #00bde0;border-radius:32px}
+.avatar{width:170px;height:170px;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 0 0 5px #00bde0;animation:bob 3s ease-in-out infinite}
+.chips span{display:inline-block;background:#e0f8fc;border-radius:20px;padding:6px 14px;margin:4px;animation:bob 3s ease-in-out infinite}
+.chips span:nth-child(even){animation-delay:-1.5s}
+#timeline details{transform:rotate(-2deg);transition:transform .3s;position:relative}
+#timeline details:nth-child(even){transform:rotate(2deg)}
+#timeline details:hover,#timeline details[open]{transform:none}
+#timeline details::before{content:'';position:absolute;top:-10px;left:42%;width:70px;height:22px;background:#00bde080}
+.reveal{opacity:0;transform:translateY(40px);transition:.8s}.reveal.in{opacity:1;transform:none}
+#floaties i{position:fixed;bottom:-40px;color:#00bde0;opacity:.45;pointer-events:none;font-style:normal;animation:floatUp linear infinite}
+.spark{position:fixed;z-index:30;color:#00bde0;pointer-events:none;font-style:normal;animation:spark .8s forwards}
+#kite{animation:bob 2s ease-in-out infinite}
+#kite::after{content:'♥';position:absolute;top:14px;left:10px;color:#00bde0}
+.cake{animation:bob 3s ease-in-out infinite}
+.cake::after{content:'• ★ • ♥ • ★ •';position:absolute;bottom:22px;left:0;width:100%;color:#fff;font-size:20px}
+.scratch{border:3px solid #00bde0;animation:bob 4s ease-in-out infinite}
+#cookie{animation:bob 2s ease-in-out infinite}#cookie.open{animation:shake .5s}
+#envelope{animation:wiggle 2.5s infinite}
+.flower{box-shadow:none;animation:grow .6s}.flower:active{box-shadow:none}
+@keyframes bob{50%{translate:0 -10px}}
+@keyframes beatHeart{50%{scale:1.3}}
+@keyframes pulse{50%{scale:1.12}}
+@keyframes wiggle{80%,100%{rotate:0deg}85%{rotate:-6deg}90%{rotate:6deg}95%{rotate:-4deg}}
+@keyframes grow{from{scale:0;rotate:-180deg}}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg)}}
+@keyframes spark{to{transform:translate(var(--x),var(--y)) scale(1.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* === WIDE LAYOUT (laptop) === */
+main{display:flex;flex-wrap:wrap}
+section{flex:1 1 100%;max-width:none;width:100%;margin:0;padding:64px max(24px,calc((100% - 1200px)/2));scroll-margin-top:45px}
+section:nth-of-type(even){background-color:#00bde014}
+nav{justify-content:safe center}
+#aboutBox,#about .card{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px}
+#about .card p{flex:1 1 300px;font-size:1.2rem}
+#video,#photo{max-width:480px}
+#paper{max-width:850px;margin:auto}
+#bed{height:420px}
+@media(min-width:900px){#booth,#cake,#quiz,#fortune{flex:1 1 50%;width:50%}}
+/* === HERO + COUNTDOWN === */
+#hero{min-height:100svh;display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:center;gap:48px;padding:32px;text-align:center;background:linear-gradient(135deg,#b3ebf5,#fff)}
+#hero h1{font-size:clamp(2.4rem,6vw,5rem);max-width:650px;margin:0}
+#hero .avatar{width:min(400px,75vw);height:auto;aspect-ratio:1}
+#countdown{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;background:linear-gradient(#00bde0,#e0f8fc)}
+#timer{display:flex;gap:10px}
+#timer div{background:#fff;border-radius:20px;padding:14px;min-width:76px;box-shadow:0 6px 0 #0090ad}
+#timer b{display:block;font:2.4rem 'Young Serif',serif}
+/* === MEMORIES: 3 cards per row on laptop, 2 on tablet, 1 on phone === */
+#timeline{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:28px}
+#timeline details{flex:0 1 340px;margin:0;max-width:100%}
+/* === GALLERY === */
+.slide{background:#fff;padding:10px;border-radius:24px;box-shadow:0 8px 20px #00bde040;margin:20px 0;transition:.4s;transform:scale(.9)}
+.slide img{border-radius:18px;aspect-ratio:4/5;object-fit:cover}
+.center .slide{transform:scale(1) rotate(-2deg)}
+.owl-nav button{width:48px;height:48px;border-radius:50%!important;background:#00bde0!important;font-size:28px!important;margin:8px}
+.owl-dot span{display:block;width:10px;height:10px;margin:4px;border-radius:50%;background:#b3ebf5}.owl-dot.active span{background:#00bde0}
+.owl-dot{background:none;box-shadow:none;padding:0;margin:0}
+/* === REASONS + BALLOONS === */
+#flips,#balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.flip{width:240px;height:180px;padding:0;background:none;box-shadow:none;perspective:800px}
+.flip>span{display:block;position:relative;height:100%;transition:.7s;transform-style:preserve-3d}
+.flip.on>span{transform:rotateY(180deg)}
+.flip span span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;border-radius:24px;background:#00bde0;backface-visibility:hidden}
+.flip span span+span{background:#fff;transform:rotateY(180deg)}
+.pop{width:110px;height:140px;border-radius:50%;padding:8px;animation:bob 3s ease-in-out infinite}
+.pop.done{background:#fff;animation:grow .5s}
+
+/* === 3-2-1 OPENING ANIMATION === */
+#intro{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#intro::before,#intro::after{content:'';position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#00bde0 0 40px,#19c9e8 40px 80px);transition:transform 1.4s cubic-bezier(.7,0,.2,1) .2s}
+#intro::before{left:0}#intro::after{right:0}
+#intro.open::before{transform:translateX(-101%)}#intro.open::after{transform:translateX(101%)}
+#intro b{position:relative;z-index:1;width:220px;height:220px;border-radius:50%;background:#fff;color:#00bde0;display:flex;align-items:center;justify-content:center;font:7rem 'Young Serif',serif;box-shadow:0 0 0 16px #ffffff60,0 0 0 34px #ffffff30;animation:count 1s ease-out both}
+#intro.open b{animation:boom 1.2s forwards}
+.opening .bit{z-index:60}
+@keyframes count{0%{scale:0;rotate:-30deg}45%{scale:1.2;rotate:8deg}65%,100%{scale:1;rotate:0deg}}
+@keyframes boom{40%{scale:1.4;opacity:1}100%{scale:4;opacity:0}}
+
+/* === HEADER === */
+nav{position:sticky;top:0;z-index:10;align-items:center;gap:6px;padding:12px 16px;background:linear-gradient(90deg,#007fae,#00bde0,#007fae);box-shadow:0 6px 18px #007fae50;border-radius:0 0 24px 24px}
+nav a{color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;transition:.25s}
+nav a:hover{background:#fff;color:#007fae;transform:translateY(-2px)}
+nav .brand{font:1.3rem 'Young Serif',serif;margin-right:12px}
+#hero{min-height:calc(100svh - 70px)}
+section{scroll-margin-top:70px}
+/* === WHITE BUTTON TEXT === */
+button{color:#fff;text-shadow:0 1px 2px #00435c;background:linear-gradient(#00bde0,#008fc0);box-shadow:0 5px 0 #00688c}
+.flip span span{color:#fff;background:linear-gradient(#00bde0,#008fc0)}
+.flip span span+span{color:#29465B;background:#fff;text-shadow:none}
+.flip,.owl-dot{background:none;box-shadow:none}
+.flower{background:none;box-shadow:none;text-shadow:none}
+/* === COUNTDOWN BACKGROUND === */
+#countdown{overflow:hidden;color:#fff;background:linear-gradient(-45deg,#00bde0,#7b6cf6,#ff7ac6,#0090c8);background-size:400% 400%;animation:sky 10s ease infinite}
+#countdown::before{content:'✦  ♥  ★  ✿  ✦  ★  ♥  ✦  ✿  ★  ♥  ✦';position:absolute;inset:5% 0;font-size:2.5rem;word-spacing:3rem;line-height:5;opacity:.35;animation:twinkle 2s ease-in-out infinite alternate}
+#countdown h1,#countdown p,#timer{position:relative;z-index:16}
+#countdown h1{text-shadow:0 4px 14px #00000040;font-size:clamp(2rem,6vw,4rem)}
+#timer div{color:#29465B;background:#ffffffe8;border:3px solid #fff;box-shadow:0 10px 30px #00000030}
+#timer b{color:#007fae}
+.balloon.float{animation:rise 10s linear infinite}
+@keyframes sky{50%{background-position:100% 100%}}
+@keyframes twinkle{to{opacity:.8;transform:scale(1.04)}}
+/* === REALISTIC BALLOONS === */
+.balloon,.pop{width:80px;height:100px;border-radius:50%/45% 45% 55% 55%;background:radial-gradient(circle at 32% 26%,#fff 0 3%,#ffffffa0 9%,var(--c) 34%,color-mix(in srgb,var(--c),#000 30%));box-shadow:inset -6px -8px 16px #00000025}
+.balloon::after,.pop:not(.done)::after{content:'';position:absolute;bottom:-9px;left:calc(50% - 7px);border:7px solid transparent;border-top:0;border-bottom:11px solid var(--c)}
+.balloon::before,.pop:not(.done)::before{content:'';position:absolute;top:calc(100% + 9px);left:50%;width:16px;height:70px;border-left:2px solid #607d8b;border-radius:50%}
+.pop{position:relative;width:100px;height:128px}
+.pop.done{color:#29465B;text-shadow:none;background:#fff;border:3px solid var(--c);border-radius:24px}
+#balloons{gap:90px 36px;padding-bottom:80px}

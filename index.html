@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Happy Birthday</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Nunito+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<!-- HEADER -->
+<nav><a class="brand" href="#hero">♥ Birthday</a><a href="#about">Her</a><a href="#gallery">Gallery</a><a href="#memories">Memories</a><a href="#reasons">Reasons</a><a href="#booth">Booth</a><a href="#cake">Cake</a><a href="#scratch">Surprises</a><a href="#pop">Balloons</a><a href="#quiz">Quiz</a><a href="#fortune">Fortune</a><a href="#garden">Garden</a><a href="#letter">Letter</a><a href="#finale">Finale</a></nav>
+<!-- COUNTDOWN (js/countdown.js) : set the date in js/content.js -->
+<div id="countdown" hidden><h1>Something sweet is coming</h1><div id="timer"></div><p>Come back when the clock hits zero.</p></div>
+<!-- HERO : opening page -->
+<header id="hero"><div><h1 id="greet"></h1><p id="sub"></p><button id="enter">Open your surprise</button></div>
+<img class="avatar" src="https://picsum.photos/seed/birthday/500/500" alt="Birthday girl"><!-- replace hero photo --></header>
+<div id="floaties" aria-hidden="true"></div>
+<div id="kite" aria-hidden="true"></div>
+<main>
+<!-- 2 ABOUT (js/main.js) -->
+<section id="about"><h2>About you</h2><div class="card">
+<img class="avatar" src="https://picsum.photos/seed/herface/400/400" alt="Her photo"><!-- replace with her photo -->
+<p>A collector of sunsets, a lover of sweet things and the person who makes every room a little brighter.</p>
+<p class="chips"><span>Sky watching</span><span>Music</span><span>Chocolate cake</span><span>Long chats</span><span>Cute puppies</span></p></div></section>
+<section id="gallery"><h2>Her moments</h2><p>Swipe or use the arrows.</p><div class="owl-carousel">
+<div class="slide"><img src="https://picsum.photos/seed/her1/500/620" alt="Her photo 1"><!-- replace slide 1 --><p>That smile</p></div>
+<div class="slide"><img src="https://picsum.photos/seed/her2/500/620" alt="Her photo 2"><!-- replace slide 2 --><p>Sunshine mode</p></div>
+<div class="slide"><img src="https://picsum.photos/seed/her3/500/620" alt="Her photo 3"><!-- replace slide 3 --><p>Pure joy</p></div>
+<div class="slide"><img src="https://picsum.photos/seed/her4/500/620" alt="Her photo 4"><!-- replace slide 4 --><p>Little star</p></div>
+<div class="slide"><img src="https://picsum.photos/seed/her5/500/620" alt="Her photo 5"><!-- replace slide 5 --><p>Cutest pose</p></div>
+<div class="slide"><img src="https://picsum.photos/seed/her6/500/620" alt="Her photo 6"><!-- replace slide 6 --><p>Forever favourite</p></div>
+</div></section>
+<!-- 3 TIMELINE (js/main.js) -->
+<section id="memories"><h2>Our memories</h2><p>Tap one to read more.</p><div id="timeline">
+<details>
+<summary><img class="pic" src="https://picsum.photos/seed/memory1/600/450" alt="Memory 1"><!-- replace image 1 -->The first hello</summary><small>12 June 2023</small><p>One small hello started a very big friendship.</p><p>We talked for hours and forgot to check the time.</p></details>
+<details>
+<summary><img class="pic" src="https://picsum.photos/seed/memory2/600/450" alt="Memory 2"><!-- replace image 2 -->Coffee and chaos</summary><small>3 September 2023</small><p>Two coffees, one spill and endless laughing.</p><p>The napkins never stood a chance.</p></details>
+<details>
+<summary><img class="pic" src="https://picsum.photos/seed/memory3/600/450" alt="Memory 3"><!-- replace image 3 -->That one trip</summary><small>18 May 2024</small><p>Wrong turns, good songs and the best view.</p><p>Getting lost was the highlight.</p></details>
+<details>
+<summary><img class="pic" src="https://picsum.photos/seed/memory4/600/450" alt="Memory 4"><!-- replace image 4 -->Rainy evening</summary><small>21 July 2025</small><p>No umbrella, no plan, no complaints.</p><p>We came home soaked and happy.</p></details>
+<details>
+<summary><img class="pic" src="https://picsum.photos/seed/memory5/600/450" alt="Memory 5"><!-- replace image 5 -->Birthday cake mission</summary><small>10 December 2025</small><p>Too much frosting, exactly as planned.</p></details>
+<details>
+<summary><img class="pic" src="https://picsum.photos/seed/memory6/600/450" alt="Memory 6"><!-- replace image 6 -->Just us laughing</summary><small>2 August 2026</small><p>Nobody remembers the joke, only the laughing.</p></details>
+</div></section>
+<!-- NEW: REASONS (js/extras.js) -->
+<section id="reasons"><h2>Why you are special</h2><p>Tap a card to flip it.</p><div id="flips"></div></section>
+<!-- 4 PHOTO BOOTH (js/photo-booth.js) -->
+<section id="booth"><h2>Photo booth</h2><p id="camMsg">Your photo stays on this device.</p>
+<video id="video" autoplay muted playsinline hidden></video><canvas id="photo" width="1200" height="1400" hidden></canvas>
+<div><select id="frame" aria-label="Frame"><option value="polaroid">Polaroid</option><option value="sky">Sky</option><option value="stars">Stars</option></select>
+<select id="filter" aria-label="Filter"><option value="none">No filter</option><option value="vintage">Vintage</option><option value="warm">Warm</option><option value="bw">Black and white</option></select></div>
+<button id="start">Open camera</button><button id="snap" hidden>Take photo</button><button id="retake" hidden>Retake</button><button id="save" hidden>Save photo</button></section>
+<!-- 5 CAKE (js/birthday-cake.js) -->
+<section id="cake"><h2>Make a wish</h2><div class="cake"><div id="candles"></div></div><button id="cakeBtn">Light the candles</button><p id="cakeMsg" aria-live="polite"></p></section>
+<!-- 6 SCRATCH (js/scratch-card.js) -->
+<section id="scratch"><h2>Scratch to reveal</h2><div id="cards" class="grid"></div></section>
+<!-- NEW: BALLOON POP (js/extras.js) -->
+<section id="pop"><h2>Pop the balloons</h2><p id="popMsg" aria-live="polite">Each one hides a little note.</p><div id="balloons"></div></section>
+<!-- 8 LETTER is placed near the end; 9 QUIZ (js/quiz.js) -->
+<section id="quiz"><h2>How well do you remember?</h2><div class="card" id="quizBox"></div></section>
+<!-- 10 FORTUNE (js/fortune-cookie.js) -->
+<section id="fortune"><h2>Fortune cookie</h2><button id="cookie" aria-label="Open the fortune cookie"></button><p id="wish" aria-live="polite">Tap the cookie.</p></section>
+<!-- 11 GARDEN (js/garden.js) -->
+<section id="garden"><h2>Garden of wishes</h2><p>Tap the soil to plant. Tap a flower to read its wish.</p><div id="bed" tabindex="0"></div><p id="flowerWish" aria-live="polite"></p><button id="clear">Clear garden</button></section>
+<!-- 8 LETTER (js/letter.js) -->
+<section id="letter"><h2>A letter for you</h2><button id="envelope" aria-label="Open the letter"></button><div class="card" id="paper" hidden></div><button id="dl" hidden>Download letter</button></section>
+<!-- 12 FINALE (js/celebration.js) -->
+<section id="finale"><h2 id="finalTitle"></h2><p id="finalMsg"></p><button id="replay">Celebrate again</button></section>
+</main>
+<!-- 7 MUSIC (js/music-player.js) -->
+<div id="player"><img id="cover" alt="" hidden><span id="song"></span><span id="bars"><i></i><i></i><i></i></span><button id="prev" aria-label="Previous">‹</button><button id="play">Play</button><button id="next" aria-label="Next">›</button></div>
+<script src="js/content.js"></script><script src="js/main.js"></script><script src="js/countdown.js"></script><script src="js/music-player.js"></script><script src="js/photo-booth.js"></script><script src="js/birthday-cake.js"></script><script src="js/scratch-card.js"></script><script src="js/quiz.js"></script><script src="js/fortune-cookie.js"></script><script src="js/garden.js"></script><script src="js/letter.js"></script><script src="js/celebration.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="js/carousel.js"></script><script src="js/extras.js"></script>
+</body></html>
