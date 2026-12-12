@@ -8,7 +8,7 @@ const CONTENT = {
   welcome: "A little sky made just for you.",
   // About and memory photos/text are in index.html
   scratch: ["You make ordinary days brighter.", "One treat is on me.", "So glad you were born.", "You get the last slice of cake."],
-  songs: [ { title: "Our song", file: "assets/music/song1.mp3", cover: "https://picsum.photos/seed/cover/100/100" } ],
+  songs: [ { title: "Our song", file: "assets/music/archana-bday-music.wav", cover: "https://picsum.photos/seed/cover/100/100" } ],
   quiz: [
     { q: "Where did we first meet?", options: ["School", "Cafe", "Online"], answer: 0 },
     { q: "Who is usually late?", options: ["You", "Me", "Both"], answer: 2 },
