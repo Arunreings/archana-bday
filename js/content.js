@@ -1,7 +1,7 @@
 /* PERSONALISE EVERYTHING HERE. No other file needs editing for text or photos. */
 const CONTENT = {
   // COUNTDOWN: "YYYY-MM-DDTHH:MM:SS" (24-hour, her phone's local time)
-  birthday: "2026-12-12T18:23:00",
+  birthday: "2026-12-27T18:23:00",
   reasons: [["Your smile","It fixes bad days."],["Your heart","Kind even when nobody is looking."],["Your laugh","Impossible not to join in."],["Your courage","You keep going, gracefully."]],
   balloons: ["Big hugs","More cake","New adventures","Sweet dreams","Endless giggles","Good luck"],
   name: "Sweetie",
