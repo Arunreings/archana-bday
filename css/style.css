@@ -36,7 +36,7 @@ summary{font-family:Caveat,cursive;font-size:1.5rem}
 @keyframes flick{to{transform:scale(.8,1.1)}}
 /* === 6 SCRATCH === */
 .scratch{position:relative;height:160px;background:#fff;border-radius:16px;overflow:hidden}
-.scratch p{padding:40px 16px}
+.scratch p{padding:0px 16px}
 .scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
 /* === 7 MUSIC === */
 #player{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;align-items:center;justify-content:center;gap:4px;background:#fffffff0;padding:6px}
