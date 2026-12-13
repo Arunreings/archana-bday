@@ -29,7 +29,7 @@ const CONTENT = {
     { q: "What is our first outing place?", options: ["Forum Mall", "My House", "Metro"], answer: 0 },
     { q: "What Color You like the most", options: ["White", "Red", "Black"], answer: 0 },
     { q: "Will you call me if you are confused?", options: ["No", "Yes", "Sometime"], answer: 1 },
-    { q: "Whick of you nick name I like a most", options: ["kaduvetti kattueruma", "Bondaa Mukki", "Paithyakari"], answer: 1 }
+    { q: "Which of your nick name I like a most", options: ["kaduvetti kattueruma", "Bondaa Mukki", "Paithyakari"], answer: 1 }
   ],
   fortunes: ["A happy surprise is coming.", "This year, something you hope for gets closer.", "Say yes to the next adventure."],
   wishes: ["May you laugh often.", "May you feel loved.", "May your plans bloom.", "May you stay curious."],
