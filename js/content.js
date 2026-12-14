@@ -1,7 +1,7 @@
 /* PERSONALISE EVERYTHING HERE. No other file needs editing for text or photos. */
 const CONTENT = {
   // COUNTDOWN: "YYYY-MM-DDTHH:MM:SS" (24-hour, her phone's local time)
-  birthday: "2026-12-1T18:23:00",
+  birthday: "2026-12-27T00:00:00",
   reasons: [
     ["Our Talks 🥹", "Enakku evlo stress irundhaalum, unkitta konjam pesinaale ella tension-um poidum. Mind free-ah, semma chill-ah aagidum."],
     ["Our Madness 😂", "Un loosu thanamaana pechu, comedy ellame serndhu irukkumbodhu oru konjam kooda bore adikkaadhu."],
